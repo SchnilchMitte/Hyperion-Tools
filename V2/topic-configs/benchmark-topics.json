@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "topics": [
+    {
+      "name": "bench.control.v1",
+      "partitions": 1,
+      "replication_factor": 1,
+      "configs": {
+        "cleanup.policy": "delete",
+        "retention.ms": "86400000",
+        "retention.bytes": "268435456",
+        "segment.ms": "3600000",
+        "segment.bytes": "67108864"
+      }
+    },
+    {
+      "name": "bench.flow.v1",
+      "partitions": 4,
+      "replication_factor": 1,
+      "configs": {
+        "cleanup.policy": "delete",
+        "retention.ms": "86400000",
+        "retention.bytes": "1073741824",
+        "segment.ms": "3600000",
+        "segment.bytes": "134217728"
+      }
+    }
+  ]
+}

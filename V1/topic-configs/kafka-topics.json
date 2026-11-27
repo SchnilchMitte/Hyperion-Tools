@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "topics": [
+    {
+      "name": "net.telemetry.device.v1",
+      "partitions": 4,
+      "replication_factor": 1,
+      "configs": {
+        "cleanup.policy": "delete",
+        "retention.ms": "604800000",
+        "retention.bytes": "2147483648",
+        "segment.ms": "3600000",
+        "segment.bytes": "134217728"
+      }
+    },
+    {
+      "name": "net.telemetry.interface.v1",
+      "partitions": 4,
+      "replication_factor": 1,
+      "configs": {
+        "cleanup.policy": "delete",
+        "retention.ms": "604800000",
+        "retention.bytes": "2147483648",
+        "segment.ms": "3600000",
+        "segment.bytes": "134217728"
+      }
+    },
+    {
+      "name": "net.flow.sample.v1",
+      "partitions": 4,
+      "replication_factor": 1,
+      "configs": {
+        "cleanup.policy": "delete",
+        "retention.ms": "86400000",
+        "retention.bytes": "8589934592",
+        "segment.ms": "3600000",
+        "segment.bytes": "134217728"
+      }
+    },
+    {
+      "name": "net.topology.node.v1",
+      "partitions": 1,
+      "replication_factor": 1,
+      "configs": {
+        "cleanup.policy": "compact"
+      }
+    },
+    {
+      "name": "net.topology.link.v1",
+      "partitions": 1,
+      "replication_factor": 1,
+      "configs": {
+        "cleanup.policy": "compact"
+      }
+    },
+    {
+      "name": "net.state.device.v1",
+      "partitions": 1,
+      "replication_factor": 1,
+      "configs": {
+        "cleanup.policy": "compact"
+      }
+    },
+    {
+      "name": "net.state.interface.v1",
+      "partitions": 1,
+      "replication_factor": 1,
+      "configs": {
+        "cleanup.policy": "compact"
+      }
+    },
+    {
+      "name": "net.control.intent.v1",
+      "partitions": 1,
+      "replication_factor": 1,
+      "configs": {
+        "cleanup.policy": "delete",
+        "retention.ms": "2592000000",
+        "retention.bytes": "536870912",
+        "segment.ms": "3600000",
+        "segment.bytes": "134217728"
+      }
+    },
+    {
+      "name": "net.control.command.v1",
+      "partitions": 1,
+      "replication_factor": 1,
+      "configs": {
+        "cleanup.policy": "delete",
+        "retention.ms": "2592000000",
+        "retention.bytes": "536870912",
+        "segment.ms": "3600000",
+        "segment.bytes": "134217728"
+      }
+    },
+    {
+      "name": "net.control.result.v1",
+      "partitions": 1,
+      "replication_factor": 1,
+      "configs": {
+        "cleanup.policy": "delete",
+        "retention.ms": "2592000000",
+        "retention.bytes": "536870912",
+        "segment.ms": "3600000",
+        "segment.bytes": "134217728"
+      }
+    },
+    {
+      "name": "net.control.verification.v1",
+      "partitions": 1,
+      "replication_factor": 1,
+      "configs": {
+        "cleanup.policy": "delete",
+        "retention.ms": "2592000000",
+        "retention.bytes": "536870912",
+        "segment.ms": "3600000",
+        "segment.bytes": "134217728"
+      }
+    },
+    {
+      "name": "net.health.heartbeat.v1",
+      "partitions": 1,
+      "replication_factor": 1,
+      "configs": {
+        "cleanup.policy": "delete",
+        "retention.ms": "86400000",
+        "retention.bytes": "268435456",
+        "segment.ms": "3600000",
+        "segment.bytes": "67108864"
+      }
+    },
+    {
+      "name": "net.health.component.v1",
+      "partitions": 1,
+      "replication_factor": 1,
+      "configs": {
+        "cleanup.policy": "compact"
+      }
+    },
+    {
+      "name": "net.experiment.event.v1",
+      "partitions": 1,
+      "replication_factor": 1,
+      "configs": {
+        "cleanup.policy": "delete",
+        "retention.ms": "7776000000",
+        "retention.bytes": "1073741824",
+        "segment.ms": "3600000",
+        "segment.bytes": "134217728"
+      }
+    },
+    {
+      "name": "net.dlq.v1",
+      "partitions": 1,
+      "replication_factor": 1,
+      "configs": {
+        "cleanup.policy": "delete",
+        "retention.ms": "2592000000",
+        "retention.bytes": "1073741824",
+        "segment.ms": "3600000",
+        "segment.bytes": "134217728"
+      }
+    }
+  ]
+}
