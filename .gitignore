@@ -1,0 +1,17 @@
+# Compiled Go tools and test binaries
+/V1/bin/
+/V1/kafka-topic-admin
+/V1/kafka-latency-test
+/V1/kafka-traffic-generator
+/V2/kafka-tool
+*.exe
+*.test
+coverage.out
+
+# Generated benchmark reports
+/V1/results/
+kafka-test-*.json
+
+# Desktop metadata
+Thumbs.db
+.DS_Store
